@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.db
+*.sqlite
+data/feeds/
+data/cache/
+.DS_Store
+*.log
+coverage/
+.turbo/

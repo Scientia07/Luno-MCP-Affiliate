@@ -1,0 +1,50 @@
+# Merchant configuration for MCP Affiliate Server
+# Copy to merchants.yaml and adjust as needed.
+
+awin:
+  enabled: true
+  merchants:
+    - name: Conrad Electronic DE
+      id: "11354"
+      commission: "4-6%"
+      feed: true
+    - name: Conrad Electronic Intl.
+      id: "5769"
+      commission: "4-6%"
+      feed: true
+    - name: Reichelt Elektronik
+      id: "14954"
+      commission: "5%"
+      feed: true
+    - name: 3DJake DE
+      id: "21761"
+      commission: "5%"
+      feed: true
+    - name: 3DJake UK
+      id: "21809"
+      commission: "5%"
+      feed: true
+    - name: Bambu Lab
+      id: "46345"
+      commission: "5%"
+      feed: true
+
+tradedoubler:
+  enabled: true
+  merchants:
+    - name: Galaxus DE
+      programmeId: "302027"
+      commission: "~3%"
+    - name: Galaxus BE
+      programmeId: "339729"
+      commission: "~3%"
+
+amazon:
+  enabled: true
+  marketplace: de        # de, com, co.uk
+  partnerTag: ""         # Set via AMAZON_PARTNER_TAG env var
+
+aliexpress:
+  enabled: false         # Enable when API access is configured
+  targetCurrency: EUR
+  shipToCountry: CH

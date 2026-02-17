@@ -1,0 +1,60 @@
+{
+  "name": "@lunolabs/mcp-affiliate",
+  "version": "0.1.0",
+  "description": "MCP server for affiliate link generation across European and global networks. Search products, match BOMs, generate affiliate links via Awin, Amazon, Tradedoubler, and more.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-affiliate": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "lint": "tsc --noEmit",
+    "feed:sync": "node dist/feeds/sync.js",
+    "inspect": "npx @anthropic-ai/model-context-protocol-inspector dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "affiliate",
+    "awin",
+    "amazon",
+    "tradedoubler",
+    "model-context-protocol",
+    "claude",
+    "ecommerce",
+    "product-search",
+    "maker",
+    "stem"
+  ],
+  "author": "LunoLabs <hello@lunolabs.ch>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Scientia07/Luno-MCP-Affiliate.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "csv-parse": "^5.5.0",
+    "dotenv": "^16.4.0",
+    "fast-xml-parser": "^4.4.0",
+    "fuse.js": "^7.0.0",
+    "zod": "^3.23.0"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
